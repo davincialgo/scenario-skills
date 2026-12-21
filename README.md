@@ -49,6 +49,8 @@ Sign-in uses OAuth with your own Arrow Algo account. You never paste a password 
 /plugin install arrowalgo-scenario-skills@arrowalgo-scenario-skills
 ```
 
+The plugin also adds the Arrow Algo MCP server, so you can skip step 2: run `/mcp` and sign in.
+
 **Claude Code: by hand**
 
 ```bash
@@ -92,6 +94,17 @@ node --test skills/building-arrowalgo-scenarios/validate-graph.test.js
 - Platform behaviour is recorded as of **2026-09-30**. Known open issues are in [`platform-status.md`](skills/running-arrowalgo-backtests/platform-status.md). Re-check older notes before relying on them.
 - Use of Arrow Algo is subject to its [terms of service](https://arrowalgo.com/terms-of-service/).
 
+## Safety, privacy and support
+
+- **Your AI can start live trading.** `start_scenario` places real orders if the scenario is linked to an exchange account. Ask for a demo run (it needs a starting balance) unless you mean to trade, and review every start, update and delete your AI proposes.
+- **What is shared.** The plugin runs no code of its own on your computer. Your AI sends its tool calls to Arrow Algo over HTTPS after you sign in and approve the connection. Your exchange API keys are never sent to the AI. See the [privacy policy](https://arrowalgo.com/privacy/).
+- **Disconnect any time.** Delete the connection's key on your API keys page in Arrow Algo.
+- **Support and security reports:** [info@arrowalgo.com](mailto:info@arrowalgo.com)
+
 ## Contributing
 
 Found a new trap, a platform issue that has since been fixed (so it can be removed), or a strategy result that holds up under the validation checklist? Open an issue or PR. Please include the evidence: the backtest window, the warmup, costs, and the benchmark.
+
+## License
+
+The skills, examples and validator in this repository are under the [MIT license](LICENSE). The Arrow Algo platform and its MCP server are a separate hosted service, covered by the [terms of service](https://arrowalgo.com/terms-of-service/).

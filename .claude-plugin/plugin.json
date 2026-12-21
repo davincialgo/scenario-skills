@@ -1,7 +1,8 @@
 {
   "name": "arrowalgo-scenario-skills",
-  "description": "Skills for building, backtesting and honestly validating ArrowAlgo trading scenarios via MCP",
-  "version": "0.1.0",
+  "displayName": "Arrow Algo",
+  "description": "Build, backtest and honestly validate trading strategies on Arrow Algo: skills plus the Arrow Algo MCP server",
+  "version": "0.2.0",
   "keywords": [
     "arrowalgo",
     "trading",
@@ -9,9 +10,13 @@
     "mcp",
     "strategy-validation"
   ],
-  "homepage": "https://github.com/davincialgo/scenario-skills",
+  "homepage": "https://arrowalgo.com",
   "repository": "https://github.com/davincialgo/scenario-skills",
+  "license": "MIT",
   "author": {
-    "name": "davincialgo"
-  }
+    "name": "Arrow Algo",
+    "email": "info@arrowalgo.com",
+    "url": "https://arrowalgo.com"
+  },
+  "privacyPolicyUrl": "https://arrowalgo.com/privacy/"
 }

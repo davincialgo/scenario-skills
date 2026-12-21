@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arrowalgo": {
+      "type": "http",
+      "url": "https://app.arrowalgo.com/mcp"
+    }
+  }
+}

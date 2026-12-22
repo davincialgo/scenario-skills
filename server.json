@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.arrowalgo/mcp",
+  "title": "Arrow Algo",
+  "description": "Build, backtest and run trading strategies on your Arrow Algo account from any AI assistant.",
+  "version": "1.0.0",
+  "websiteUrl": "https://arrowalgo.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.arrowalgo.com/mcp"
+    }
+  ]
+}
